@@ -1,0 +1,9 @@
+AutoPrimitive3D
+RigidBody3D
+CharacterBody3D
+Node
+CollisionShape3D
+MeshInstance3D
+ImporterMeshInstance3D
+CollisionPolygon3D
+StaticBody3D
